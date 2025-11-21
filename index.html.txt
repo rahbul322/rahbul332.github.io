@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Business Name</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Your Business Name</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Grow Your Business With Us</h2>
+    <p>We provide high-quality services to help your business succeed.</p>
+    <a class="btn" href="#contact">Get Started</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>We are a professional business providing top-notch services to clients worldwide.</p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+        <h3>Service 1</h3>
+        <p>Description of your first service.</p>
+    </div>
+    <div class="service-box">
+        <h3>Service 2</h3>
+        <p>Description of your second service.</p>
+    </div>
+    <div class="service-box">
+        <h3>Service 3</h3>
+        <p>Description of your third service.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: yourbusiness@email.com</p>
+</section>
+
+<footer>
+    <p>© 2025 Your Business Name</p>
+</footer>
+
+</body>
+</html>
